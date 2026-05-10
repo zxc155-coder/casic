@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="CleanPro — клининговая компания. Уборка квартир, офисов, после ремонта. Профессиональный клининг с гарантией качества. Заявка онлайн за 30 секунд." />
+  <meta name="theme-color" content="#0EA5E9" />
+  <title>CleanPro — клининговая компания | Профессиональная уборка</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><circle cx='32' cy='32' r='30' fill='%230EA5E9'/><text x='50%25' y='55%25' font-size='34' font-family='Arial' font-weight='800' text-anchor='middle' fill='white'>C</text></svg>" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#" class="logo" aria-label="CleanPro — на главную">
+        <span class="logo__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 18c0-5 4-9 9-9 4 0 6 3 6 3s2-3 6-3" />
+            <circle cx="11" cy="22" r="2" />
+            <circle cx="19" cy="25" r="1.6" />
+            <circle cx="24" cy="20" r="1.2" />
+          </svg>
+        </span>
+        <span class="logo__text">Clean<span>Pro</span></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Главное меню">
+        <a href="#services">Услуги</a>
+        <a href="#benefits">Преимущества</a>
+        <a href="#process">Как работаем</a>
+        <a href="#pricing">Цены</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+
+      <div class="header__actions">
+        <a href="tel:+74951234567" class="header__phone">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.33 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          +7 (495) 123-45-67
+        </a>
+        <a href="#contact" class="btn btn--primary header__cta">Заказать уборку</a>
+        <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="bubble bubble--1"></div>
+        <div class="bubble bubble--2"></div>
+        <div class="bubble bubble--3"></div>
+        <div class="bubble bubble--4"></div>
+        <div class="bubble bubble--5"></div>
+      </div>
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <span class="badge">
+            <span class="badge__dot"></span> Работаем 24/7 по Москве и области
+          </span>
+          <h1 class="hero__title">
+            Профессиональная уборка<br>
+            <span class="grad">с гарантией чистоты</span>
+          </h1>
+          <p class="hero__subtitle">
+            Команда CleanPro приедет в удобное время и сделает идеально:
+            квартиры, офисы, после ремонта, мытьё окон и химчистка мягкой мебели.
+            Используем только сертифицированные средства.
+          </p>
+
+          <div class="hero__cta">
+            <a href="#contact" class="btn btn--primary btn--lg">
+              Оставить заявку
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+            <a href="#pricing" class="btn btn--ghost btn--lg">Посмотреть цены</a>
+          </div>
+
+          <ul class="hero__stats">
+            <li>
+              <strong>12&nbsp;лет</strong>
+              <span>на рынке клининга</span>
+            </li>
+            <li>
+              <strong>15&nbsp;000+</strong>
+              <span>довольных клиентов</span>
+            </li>
+            <li>
+              <strong>4.9 / 5</strong>
+              <span>средний рейтинг</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero__card" aria-label="Быстрый расчёт стоимости">
+          <h2 class="hero__card-title">Рассчитайте стоимость</h2>
+          <p class="hero__card-sub">Ответьте на 2 вопроса — и мы перезвоним за 5 минут с точной ценой.</p>
+
+          <form class="quick-form" id="quickForm" novalidate>
+            <label class="field">
+              <span>Тип уборки</span>
+              <select name="service" required>
+                <option value="">Выберите услугу</option>
+                <option>Поддерживающая уборка</option>
+                <option>Генеральная уборка</option>
+                <option>После ремонта</option>
+                <option>Уборка офиса</option>
+                <option>Мытьё окон</option>
+                <option>Химчистка мебели</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Площадь, м²</span>
+              <input type="number" name="area" min="10" max="2000" placeholder="60" required />
+            </label>
+            <label class="field">
+              <span>Ваш телефон</span>
+              <input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required />
+            </label>
+            <button type="submit" class="btn btn--primary btn--block">
+              Рассчитать стоимость
+            </button>
+            <p class="quick-form__note">
+              Нажимая кнопку, вы соглашаетесь с <a href="#">политикой обработки данных</a>.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section" id="services">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="eyebrow">Услуги</span>
+          <h2>Делаем чисто всё, что нужно убрать</h2>
+          <p>Под каждый запрос — отдельная команда с подходящим инвентарём и средствами.</p>
+        </header>
+
+        <div class="services">
+          <article class="service reveal">
+            <div class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8"/><path d="M5 9v11h14V9"/><path d="M10 20v-6h4v6"/></svg>
+            </div>
+            <h3>Уборка квартир</h3>
+            <p>Поддерживающая или генеральная — пыль, полы, сантехника, кухня, окна.</p>
+            <span class="service__price">от 2 500 ₽</span>
+          </article>
+
+          <article class="service reveal">
+            <div class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+            </div>
+            <h3>Уборка офисов</h3>
+            <p>Ежедневно, еженедельно или разово. Без перерывов в работе сотрудников.</p>
+            <span class="service__price">от 70 ₽/м²</span>
+          </article>
+
+          <article class="service reveal">
+            <div class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2l6 6-9 9H5v-6l9-9z"/><path d="M13 3l5 5"/></svg>
+            </div>
+            <h3>После ремонта</h3>
+            <p>Удаление пыли, краски, цемента, защитных плёнок. Готовим квартиру к жизни.</p>
+            <span class="service__price">от 150 ₽/м²</span>
+          </article>
+
+          <article class="service reveal">
+            <div class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="1"/><path d="M3 12h18M12 3v18"/></svg>
+            </div>
+            <h3>Мытьё окон</h3>
+            <p>Окна, балконы, витрины, фасады. Профессиональная скребок-сгонка без разводов.</p>
+            <span class="service__price">от 350 ₽/окно</span>
+          </article>
+
+          <article class="service reveal">
+            <div class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18h16v3H4z"/><path d="M5 18V8l3-5h8l3 5v10"/><path d="M9 13h6"/></svg>
+            </div>
+            <h3>Химчистка мебели</h3>
+            <p>Диваны, кресла, матрасы, ковры. Удаляем пятна, запахи и аллергены.</p>
+            <span class="service__price">от 1 200 ₽</span>
+          </article>
+
+          <article class="service reveal">
+            <div class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/><circle cx="12" cy="12" r="3"/></svg>
+            </div>
+            <h3>Дезинфекция</h3>
+            <p>Озонирование, обработка от вирусов и плесени сертифицированными средствами.</p>
+            <span class="service__price">от 90 ₽/м²</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefits -->
+    <section class="section section--alt" id="benefits">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="eyebrow">Почему мы</span>
+          <h2>4 причины выбрать CleanPro</h2>
+          <p>Делаем уборку лучше, чем вы ожидаете — и с понятной гарантией.</p>
+        </header>
+
+        <div class="benefits">
+          <div class="benefit reveal">
+            <div class="benefit__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+            </div>
+            <h3>Опытная команда</h3>
+            <p>Все клинеры официально оформлены, проходят обучение и аттестацию каждые 3 месяца.</p>
+          </div>
+
+          <div class="benefit reveal">
+            <div class="benefit__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 4v6c0 5-3.5 9.5-8 10-4.5-.5-8-5-8-10V6l8-4z"/><path d="M9 12l2 2 4-4"/></svg>
+            </div>
+            <h3>Гарантия качества</h3>
+            <p>Если что-то не понравится — вернёмся и переделаем бесплатно в течение 24 часов.</p>
+          </div>
+
+          <div class="benefit reveal">
+            <div class="benefit__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <h3>Приедем за 2 часа</h3>
+            <p>Срочные заявки в Москве и области — выезд бригады в течение 2 часов после звонка.</p>
+          </div>
+
+          <div class="benefit reveal">
+            <div class="benefit__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12c2-7 16-7 18 0-2 7-16 7-18 0z"/><circle cx="12" cy="12" r="3"/></svg>
+            </div>
+            <h3>Безопасные средства</h3>
+            <p>Гипоаллергенная химия с экосертификатами. Безопасно для детей и животных.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section class="section" id="process">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="eyebrow">Как мы работаем</span>
+          <h2>4 простых шага до идеальной чистоты</h2>
+          <p>От заявки до сияющей квартиры — всё под контролем менеджера.</p>
+        </header>
+
+        <ol class="steps">
+          <li class="step reveal"><span class="step__num">01</span><h3>Заявка</h3><p>Оставьте заявку на сайте или позвоните — отвечаем за 5 минут.</p></li>
+          <li class="step reveal"><span class="step__num">02</span><h3>Расчёт</h3><p>Менеджер подберёт услугу, рассчитает точную стоимость и согласует время.</p></li>
+          <li class="step reveal"><span class="step__num">03</span><h3>Уборка</h3><p>Бригада приезжает со своим инвентарём и средствами и делает работу.</p></li>
+          <li class="step reveal"><span class="step__num">04</span><h3>Приёмка</h3><p>Принимаете работу. Платите только если всё устраивает — иначе переделаем.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="section section--alt" id="pricing">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="eyebrow">Цены</span>
+          <h2>Прозрачные тарифы без скрытых платежей</h2>
+          <p>Цена фиксируется до начала работ. Доплат «по факту» не бывает.</p>
+        </header>
+
+        <div class="plans">
+          <article class="plan reveal">
+            <h3 class="plan__name">Поддерживающая</h3>
+            <div class="plan__price"><span class="plan__amount">2 500 ₽</span><span class="plan__per">/ от 1 ч 30 мин</span></div>
+            <ul class="plan__features">
+              <li>Пыль, полы, сантехника</li>
+              <li>Кухня и плита снаружи</li>
+              <li>Зеркала и стеклянные поверхности</li>
+              <li>Вынос мусора</li>
+            </ul>
+            <a href="#contact" class="btn btn--ghost btn--block">Заказать</a>
+          </article>
+
+          <article class="plan plan--featured reveal">
+            <span class="plan__badge">Популярно</span>
+            <h3 class="plan__name">Генеральная</h3>
+            <div class="plan__price"><span class="plan__amount">от 5 900 ₽</span><span class="plan__per">/ за квартиру до 50 м²</span></div>
+            <ul class="plan__features">
+              <li>Всё из «поддерживающей»</li>
+              <li>Внутри шкафов и техники</li>
+              <li>Мытьё окон с двух сторон</li>
+              <li>Удаление известкового налёта</li>
+              <li>Радиаторы и плинтусы</li>
+            </ul>
+            <a href="#contact" class="btn btn--primary btn--block">Заказать</a>
+          </article>
+
+          <article class="plan reveal">
+            <h3 class="plan__name">После ремонта</h3>
+            <div class="plan__price"><span class="plan__amount">от 150 ₽/м²</span><span class="plan__per">/ зависит от загрязнений</span></div>
+            <ul class="plan__features">
+              <li>Удаление строительной пыли</li>
+              <li>Снятие защитных плёнок</li>
+              <li>Очистка от краски и шпатлёвки</li>
+              <li>Финишная мойка и полировка</li>
+            </ul>
+            <a href="#contact" class="btn btn--ghost btn--block">Заказать</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="section" id="reviews">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="eyebrow">Отзывы</span>
+          <h2>Нам доверяют сотни клиентов</h2>
+          <p>Несколько свежих отзывов из Яндекс.Карт и нашего телеграм-канала.</p>
+        </header>
+
+        <div class="reviews">
+          <figure class="review reveal">
+            <div class="review__rating" aria-label="Оценка 5 из 5">★★★★★</div>
+            <blockquote>«Заказывала генеральную уборку после переезда. Приехали вовремя, работали 4 часа, квартира блестит. Особенно понравилось, как помыли вытяжку — даже муж заметил.»</blockquote>
+            <figcaption>
+              <span class="review__avatar" style="background:#0EA5E9">А</span>
+              <div><strong>Анна М.</strong><span>Москва, ЖК «Скандинавия»</span></div>
+            </figcaption>
+          </figure>
+
+          <figure class="review reveal">
+            <div class="review__rating" aria-label="Оценка 5 из 5">★★★★★</div>
+            <blockquote>«Делаем уборку офиса на 200 м² раз в неделю уже год. Ни одной жалобы от сотрудников, всегда чисто. Менеджер на связи, оплата по счёту — всё удобно.»</blockquote>
+            <figcaption>
+              <span class="review__avatar" style="background:#06B6D4">Д</span>
+              <div><strong>Дмитрий С.</strong><span>Директор IT-компании</span></div>
+            </figcaption>
+          </figure>
+
+          <figure class="review reveal">
+            <div class="review__rating" aria-label="Оценка 5 из 5">★★★★★</div>
+            <blockquote>«После ремонта была катастрофа: пыль везде, плёнки, краска на окнах. CleanPro вернули квартиру в идеальное состояние за один день. Цена — как обещали.»</blockquote>
+            <figcaption>
+              <span class="review__avatar" style="background:#22C55E">О</span>
+              <div><strong>Ольга К.</strong><span>Балашиха</span></div>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section--alt" id="faq">
+      <div class="container container--narrow">
+        <header class="section__head reveal">
+          <span class="eyebrow">FAQ</span>
+          <h2>Частые вопросы</h2>
+          <p>Если не нашли ответ — напишите нам, ответим за пару минут.</p>
+        </header>
+
+        <div class="faq">
+          <details class="faq__item reveal">
+            <summary>Какие средства и инвентарь вы используете?</summary>
+            <p>Только сертифицированную химию европейских и российских брендов с экомаркировкой. Инвентарь — наш: пароочистители, профессиональные пылесосы, микрофибра. От вас ничего не нужно.</p>
+          </details>
+          <details class="faq__item reveal">
+            <summary>Можно ли заказать уборку на сегодня?</summary>
+            <p>Да, в Москве и области бригада выезжает в течение 2 часов после подтверждения заявки. На срочные заказы действует наценка 15%.</p>
+          </details>
+          <details class="faq__item reveal">
+            <summary>Что делать, если качество не устраивает?</summary>
+            <p>В течение 24 часов после уборки сообщите менеджеру — мы бесплатно вернёмся и переделаем все спорные участки. Это закреплено в договоре.</p>
+          </details>
+          <details class="faq__item reveal">
+            <summary>Как происходит оплата?</summary>
+            <p>Наличными или картой курьеру по факту, либо безналичный расчёт по счёту для юр. лиц. Аванс не берём.</p>
+          </details>
+          <details class="faq__item reveal">
+            <summary>Работаете ли вы с юридическими лицами?</summary>
+            <p>Да, у нас есть отдел корпоративных продаж. Заключаем договор, выставляем закрывающие документы, работаем с НДС.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section--cta" id="contact">
+      <div class="container contact">
+        <div class="contact__info reveal">
+          <span class="eyebrow eyebrow--light">Связаться с нами</span>
+          <h2>Закажите уборку — перезвоним за 5 минут</h2>
+          <p>Оставьте телефон, и наш менеджер свяжется с вами, чтобы обсудить детали и согласовать удобное время.</p>
+
+          <ul class="contact__list">
+            <li>
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.33 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <a href="tel:+74951234567">+7 (495) 123-45-67</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4z"/><path d="m22 6-10 7L2 6"/></svg>
+              <a href="mailto:hello@cleanpro.ru">hello@cleanpro.ru</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Москва, ул. Тверская, д. 12, оф. 305
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+              Ежедневно, 24/7
+            </li>
+          </ul>
+        </div>
+
+        <form class="contact__form reveal" id="contactForm" novalidate>
+          <h3>Оставить заявку</h3>
+          <label class="field">
+            <span>Имя</span>
+            <input type="text" name="name" placeholder="Как к вам обращаться?" required minlength="2" />
+          </label>
+          <label class="field">
+            <span>Телефон</span>
+            <input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required />
+          </label>
+          <label class="field">
+            <span>Что нужно убрать?</span>
+            <textarea name="message" rows="3" placeholder="Например: квартира 65 м², после ремонта, нужны окна"></textarea>
+          </label>
+          <button type="submit" class="btn btn--primary btn--block btn--lg">Отправить заявку</button>
+          <p class="form__status" id="formStatus" role="status" aria-live="polite"></p>
+          <p class="quick-form__note">
+            Нажимая кнопку, вы соглашаетесь с <a href="#">политикой обработки данных</a>.
+          </p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#" class="logo logo--light" aria-label="CleanPro">
+          <span class="logo__mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 18c0-5 4-9 9-9 4 0 6 3 6 3s2-3 6-3"/>
+              <circle cx="11" cy="22" r="2"/>
+              <circle cx="19" cy="25" r="1.6"/>
+              <circle cx="24" cy="20" r="1.2"/>
+            </svg>
+          </span>
+          <span class="logo__text">Clean<span>Pro</span></span>
+        </a>
+        <p>Профессиональный клининг в Москве и области. Делаем чисто с 2013 года.</p>
+      </div>
+
+      <div class="footer__col">
+        <h4>Услуги</h4>
+        <ul>
+          <li><a href="#services">Уборка квартир</a></li>
+          <li><a href="#services">Уборка офисов</a></li>
+          <li><a href="#services">После ремонта</a></li>
+          <li><a href="#services">Мытьё окон</a></li>
+          <li><a href="#services">Химчистка мебели</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>Компания</h4>
+        <ul>
+          <li><a href="#benefits">О нас</a></li>
+          <li><a href="#process">Как работаем</a></li>
+          <li><a href="#pricing">Цены</a></li>
+          <li><a href="#reviews">Отзывы</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>Контакты</h4>
+        <ul>
+          <li><a href="tel:+74951234567">+7 (495) 123-45-67</a></li>
+          <li><a href="mailto:hello@cleanpro.ru">hello@cleanpro.ru</a></li>
+          <li>Москва, Тверская, 12</li>
+          <li>Работаем 24/7</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© <span id="year">2026</span> CleanPro. Все права защищены.</span>
+      <div class="footer__links">
+        <a href="#">Политика конфиденциальности</a>
+        <a href="#">Договор оферты</a>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#contact" class="fab" aria-label="Заказать уборку">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.33 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+  </a>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
